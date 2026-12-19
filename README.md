@@ -59,7 +59,7 @@ BriefReady/
 
 ```bash
 git clone https://github.com/sungjinwoo0001/BriefReady-AI
-cd BriefReady
+cd BriefReady-AI
 ```
 
 ### 2. Create and activate a virtual environment
